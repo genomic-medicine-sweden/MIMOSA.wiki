@@ -1,0 +1,3 @@
+Intended purpose
+English 
+Swedish
