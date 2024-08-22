@@ -1,3 +1,8 @@
+**2024_08_22**
+Meeting in Örebro
+Att:Paula, Jenny, Olivia, Mårten, Halfdan (on zoom)
+
+
 
 **2024_06_20**
 
