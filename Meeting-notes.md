@@ -4,8 +4,16 @@ Meeting in Örebro
 
 Att:Paula, Jenny, Olivia, Mårten, Halfdan (on zoom)
 
-* Status Bonsai in L
-* 
+* Status Bonsai
+    Bonsai is running in Linköping now. Clustering not working (same in Örebro).
+    Halfdan continues to liase with Lund to resolve clustering and the best practice to share data between Bonsai and MIMOSA. 
+
+* Framtida "GMSprojekt" med MRSA och espla där all data kommer att skickas till NGP. Förbereda för detta i MIMOSA.
+
+* Olivia made a short demo of the front-end of MIMOSA.
+
+* Hur skapas alerten? Mailas ansvariga? Var sker detta? Direkt till feedback till den som laddar upp. 
+Distansmått?
 
 
 
