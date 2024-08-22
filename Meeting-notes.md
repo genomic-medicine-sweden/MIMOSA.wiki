@@ -4,6 +4,9 @@ Meeting in Örebro
 
 Att:Paula, Jenny, Olivia, Mårten, Halfdan (on zoom)
 
+* Status Bonsai in L
+* 
+
 
 
 **2024_06_20**
