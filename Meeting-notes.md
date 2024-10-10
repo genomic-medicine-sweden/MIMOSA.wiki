@@ -1,3 +1,26 @@
+**2024_10_XX** (inte vecka 43, kanske 45, kolla höstlov)
+
+**2024_10_10**
+
+Närvarande: Halfdan, Jenny, Paula, Olivia, Mårten
+
+Örebro:
+Fortsätter med frontend/backend.
+
+Linköping:
+1. Undersöker hierkisk klustring (efter förslag från Lund). Enterobase implementation är bra start
+
+2. Lägger till postnummer i JASEN (eller får någon i JASEN-teamet att göra det)
+
+3. Testa implementering (när MIMOSA är på GMS-git, nästa vecka - mail/slack)
+
+
+
+**2024_09_XX**
+
+Halfdan lägger in anteckningar från hackMD
+
+
 **2024_08_22**
 
 Meeting in Örebro
