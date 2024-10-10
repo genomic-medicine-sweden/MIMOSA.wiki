@@ -61,9 +61,7 @@ Add clustergroup in Jasen ?
 
 Hierarkisk clustering är på väg in i Jasen. Inom ett halvår kan Hierrkisk klustring vara på plats
 
-Agens mikrobiology = patogener
-
-* Halfdan kolla på 
+* Linköping kolla på 
   - Kolla Jasen repot och se hur det är upplagt
   - Nextflow DSL2 används
   - Kolla hur Enterobase gör klustring
