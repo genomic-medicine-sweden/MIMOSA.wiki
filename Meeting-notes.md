@@ -8,7 +8,7 @@ Närvarande: Halfdan, Jenny, Paula, Olivia, Mårten
 Fortsätter med frontend/backend.
 
 Linköping:
-1. Undersöker hierkisk klustring (efter förslag från Lund). Enterobase implementation är bra start
+1. Undersöker hierarkisk klustring (efter förslag från Lund). Enterobase implementation är bra start
 
 2. Lägger till postnummer i JASEN (eller får någon i JASEN-teamet att göra det)
 
@@ -16,9 +16,57 @@ Linköping:
 
 
 
-**2024_09_XX**
+**2024_09_18**
 
-Halfdan lägger in anteckningar från hackMD
+Meeting Örebro, Linköping, Lund
+
+* How Mimosa can access clustering distances
+
+The plan for Mimosa is to build a cluster tree that grows with submitted samples?
+Newly submitted samples are positioned in the clustertree. It is not realistic to cluster too many samples. A similarity cutoff could be specified. If samples are identical/very similar and outbreak warning is indicated.
+
+The clustering will be indicative and needs validation with more accurate clustering possibly with Bonsai.
+
+Agnostic approach?
+
+* Mimosa access Bonsai API
+
+Access Bonsai API through http://ip-adress:8001/docs. 
+
+Bonsai använder Grapetree för att visualisera clustring
+
+An issue is that Bonsai will not store any clustering information.
+A set of samples can be provide to the custer API for clustering.
+A cluster tree in Newick formmat wil be returned.
+
+
+* Add clustering functionality to Jasen?
+
+Could possibly use Jasen output directly
+
+Can still use Bonsai for  quality check. Can add comments that can later be accessed by API.
+
+* [Enterobase hierarcical clustering](https://enterobase.warwick.ac.uk/)
+
+Hierarcical clustering, nomenclatur??
+
+Entrobase hieracical clustering, funkar isåfall bara för cgmlst data
+
+Gjorde Public Health England för 5 år sedan med snp data. Skapa mumericclustre(?). Är adressen identisk så är det inga skillnader.
+Sträng med integers som man kan filtrera på.
+
+https://enterobase.warwick.ac.uk/
+
+Add clustergroup in Jasen ?
+
+Hierarkisk clustering är på väg in i Jasen. Inom ett halvår kan Hierrkisk klustring vara på plats
+
+Agens mikrobiology = patogener
+
+* Halfdan kolla på 
+  - Kolla Jasen repot och se hur det är upplagt
+  - Nextflow DSL2 används
+  - Kolla hur Enterobase gör klustring
 
 
 **2024_08_22**
