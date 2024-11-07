@@ -3,7 +3,10 @@
 Närvarande: Halfdan, Jenny, Olivia, Mårten
 
 Linköping:
-Har kört grapetree på exempeldata. Lite svårtolkat. Halfdan testar att köra ReporTree ( https://github.com/insapathogenomics/ReporTree ) som ger lite mer valmöjligheter för annotering av kluster/outbreak. 
+Har kört grapetree på exempeldata. Lite svårtolkat. Halfdan testar att köra ReporTree ( https://github.com/insapathogenomics/ReporTree ) som ger lite mer valmöjligheter för annotering av kluster/outbreak.
+
+Örebro:
+Fortsätter med front-end.
 
 
 **2024_10_10**
