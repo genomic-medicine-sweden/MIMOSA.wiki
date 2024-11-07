@@ -1,4 +1,10 @@
-**2024_10_XX** (inte vecka 43, kanske 45, kolla höstlov)
+**2024_11_07** 
+
+Närvarande: Halfdan, Jenny, Olivia, Mårten
+
+Linköping:
+Har kört grapetree på exempeldata. Lite svårtolkat. Halfdan testar att köra ReporTree ( https://github.com/insapathogenomics/ReporTree ) som ger lite mer valmöjligheter för annotering av kluster/outbreak. 
+
 
 **2024_10_10**
 
