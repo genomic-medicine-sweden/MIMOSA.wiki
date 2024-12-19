@@ -29,7 +29,7 @@ files <- list.files(args[1],pattern = "*.json")
 list_of_dfs <- vector("list", length(files))
 list_of_row_names <- vector("list", length(files))
 
-# function to compare rows (to find missing data codes), not used butcold be useful
+# function to compare rows (to find missing data codes), not used but could be useful
 
 compare_rows <- function(df, row1, row2) {
   # Ensure row indices are valid
