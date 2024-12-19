@@ -1,3 +1,4 @@
+```
 # Run Jasen
 nextflow run /home/halfdan/projects_u_22_04/jasen/main.nf \
 -profile staphylococcus_aureus 
@@ -15,3 +16,5 @@ python reportree.py -m ./input/metadata.tsv \
 -out ./output_examples/kvalitets_utskick_utbrottsutr_MRSA/grapetree_MSTreeV2/clust_thres_0/kvalitets_utskick_utbrottsutr_MRSA \
 --analysis grapetree \
 --method MSTreeV2 -thr 0
+
+```
