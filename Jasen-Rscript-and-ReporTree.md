@@ -1,4 +1,6 @@
 ```
+#!/usr/bin/env bash
+
 # Run Jasen
 nextflow run /home/halfdan/projects_u_22_04/jasen/main.nf \
 -profile staphylococcus_aureus 
