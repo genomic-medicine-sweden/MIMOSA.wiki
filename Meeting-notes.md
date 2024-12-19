@@ -1,3 +1,4 @@
+**2024_12_19** 
 **2024_11_07** 
 
 Närvarande: Halfdan, Jenny, Olivia, Mårten
