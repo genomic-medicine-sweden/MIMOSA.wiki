@@ -72,7 +72,7 @@ names(rownames) <- "jasenid"
 df2 <- cbind(rownames,df) %>%
   as_tibble()
 
-
+# uncomment to use the compare_rows function
 #result <- compare_rows(df2, 10, 11)
 #result
 
