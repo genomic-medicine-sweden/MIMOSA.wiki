@@ -1,5 +1,6 @@
-library(rjson)
+### R 
 ```
+library(rjson)
 library(tidyverse)
 library(readr)
 
@@ -135,3 +136,68 @@ write_tsv(
 
 
 ```
+### Python 
+import os
+import json
+import pandas as pd
+
+def process_json_files(input_folder, output_folder):
+    if not os.path.exists(output_folder):
+        os.makedirs(output_folder)
+
+    output_file = os.path.join(output_folder, "cgmlst.tsv")
+
+    # Collect data from JSON files
+    json_files = [f for f in os.listdir(input_folder) if f.endswith('.json')]
+    if not json_files:
+        print("No JSON files found in the specified folder.")
+        return
+
+    data_frames = []
+
+    for json_file in json_files:
+        with open(os.path.join(input_folder, json_file), 'r') as f:
+            data = json.load(f)
+
+            # Extract alleles from the specific cgmlst typing result
+            typing_result = next((result for result in data.get("typing_result", []) if result.get("type") == "cgmlst"), None)
+            if not typing_result:
+                print(f"Skipping file {json_file}: No 'cgmlst' typing result found.")
+                continue
+
+            alleles = typing_result.get("result", {}).get("alleles", {})
+            df = pd.DataFrame([alleles])
+            df["jasenid"] = json_file  # Add identifier as a column
+            data_frames.append(df)
+
+    # Combine data into a single DataFrame
+    if data_frames:
+        df_combined = pd.concat(data_frames, ignore_index=True)
+
+        # Replace missing data codes
+        missing_codes = ["ASM", "EXC", "INF", "LNF", "PLNF", "PLOT3", "PLOT5",
+                         "LOTSC", "NIPH", "NIPHEM", "PAMA", "ALM"]
+        df_combined.replace(missing_codes, "0", inplace=True)
+
+
+        print("DataFrame Preview:")
+        print(df_combined.head())
+
+
+# Save the result to a TSV file
+        df_combined.to_csv(output_file, sep='\t', index=False)
+        print(f"Processed data saved to {output_file}")
+    else:
+        print("No valid data to process.")
+
+# Usage
+if __name__ == "__main__":
+    import sys
+    if len(sys.argv) != 3:
+        print("Usage: python script.py <input_json_folder> <output_folder>")
+        sys.exit(1)
+
+    input_folder = sys.argv[1]
+    output_folder = sys.argv[2]
+    process_json_files(input_folder, output_folder)
+
