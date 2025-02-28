@@ -1,10 +1,12 @@
-**2025_02_27
+**2025_02_27**
+
 Kollade QCMD MRSATP utskick data och klustring. Reportree (cgMLST) vs SNP (Linköpings flöde) ser bra ut jämfört med facit. Det är några bitar som behöver fixas innan Linköping kan testa MIMOSA med detta utskick. Ändringarna kommer vara klara innan nästa möte (4 veckor). Linköping skapar fejkad meta-data för utskicket.
 
 
 
 
 **2024_12_19** 
+
 **2024_11_07** 
 
 Närvarande: Halfdan, Jenny, Olivia, Mårten
