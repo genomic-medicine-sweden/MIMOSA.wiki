@@ -1,3 +1,15 @@
+**2025_03_27**
+
+Vissa installeringsproblem för Linköping. Får gamla interfacet. Nytt interface efter att images laddades och byggdes om men krånglar med koppling till Bonsai. Mårten testar installera allt på ny server i Örebro för att utesluta fel i kodbasen.
+
+Olivia undersöker möjligheten att byta React mot next eller vite. Men först ska installationen gått bra i Linköping.
+
+Olivia lägger upp ett skript i repot för rensning av en mongoDB. 
+
+Jenny och Halfdan undersöker hur specifika vi måste vara med partitions (reporTree) när resultat presenteras. (hur agens-specifikt blir det t.ex.?)
+
+Linköping har TB och Klebsiella som möjliga test-data-set. TB körs av fohm, Link och Lund (bl.a.), kan vara värt att testa. Fohm sköter klustring.
+
 **2025_02_27**
 
 Kollade QCMD MRSATP utskick data och klustring. Reportree (cgMLST) vs SNP (Linköpings flöde) ser bra ut jämfört med facit. Det är några bitar som behöver fixas innan Linköping kan testa MIMOSA med detta utskick. Ändringarna kommer vara klara innan nästa möte (4 veckor). Linköping skapar fejkad meta-data för utskicket.
