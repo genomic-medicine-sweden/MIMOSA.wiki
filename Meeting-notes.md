@@ -1,3 +1,11 @@
+**2025_05_06**
+
+Presentation 14 maj på Mikro GMS Workshop - riktat mot smittskydd. Jenny håller i presentation.
+Jenny har hittat ytterligare testdata, Mårten skickar över länk för delning. 
+Halvdan ska testa installationen ytterligare en gång på server, tidigare gjort på egen dator.
+Status för JASEN och BONSAI på NGPn  (Mårten kollar via slack).
+
+
 **2025_03_27**
 
 Vissa installeringsproblem för Linköping. Får gamla interfacet. Nytt interface efter att images laddades och byggdes om men krånglar med koppling till Bonsai. Mårten testar installera allt på ny server i Örebro för att utesluta fel i kodbasen.
