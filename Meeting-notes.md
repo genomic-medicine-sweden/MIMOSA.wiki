@@ -1,3 +1,17 @@
+**2025_05_22**
+
+Presentation 14 maj på Mikro GMS Workshop - succe.
+
+Örebro fått (nästan alla) klebsiella filer.
+
+Mårten och Olivia har möte med NGP (Jens och Per)
+
+Halfdan har lite problem med att installera på en remote host. Ska felsöka med Linköpings IT.
+
+Resultat från reportree sparas i temporär fil, tas bort vid uppladdning till databas. Bättre selektion av de likheter som behövs hämtas nu (och inte allt).
+Lägger till avdelning i metadatan.
+
+
 **2025_05_06**
 
 Presentation 14 maj på Mikro GMS Workshop - riktat mot smittskydd. Jenny håller i presentation.
