@@ -1,3 +1,11 @@
+**2025_06_19**
+
+Genomgång av senaste ändringarna. Användarhantering och notifieringar implementerade.
+
+Nästa möte preliminärt 7 augusti.
+
+
+
 **2025_05_22**
 
 Presentation 14 maj på Mikro GMS Workshop - succe.
