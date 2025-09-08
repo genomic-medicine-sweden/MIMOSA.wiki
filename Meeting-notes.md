@@ -1,3 +1,12 @@
+**2025_09_08**
+
+Möte Göteborg 18/9. Mårten,Jenny och Halfdan. Mårten mailar Annelie Lago angående mall för presentation.
+
+Release v0.1.0 - Installerad och testad i Linköping. Olivia hör av sig till Jens ang.  
+Halfdan analyserar koden med copilot/ChatGPT. 
+Jenny tar fram E.Coli testdata och Halfdan kör genom JASEN och delar.
+
+
 **2025_06_19**
 
 Genomgång av senaste ändringarna. Användarhantering och notifieringar implementerade.
