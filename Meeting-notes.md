@@ -1,3 +1,13 @@
+**2025_10_13**
+
+E.coli och Klebsiella körda i JASEN. Två fel (kopplade till konfig). Halfdan rapporterar issue till JASEN.
+
+Genomgång av datascheman.
+
+Lite osäkerhet angående koppling via Bonsai. Mårten utreder vidare.
+
+
+
 **2025_09_08**
 
 Möte Göteborg 18/9. Mårten,Jenny och Halfdan. Mårten mailar Annelie Lago angående mall för presentation.
