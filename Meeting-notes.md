@@ -1,3 +1,15 @@
+**2025_12_15**
+
+
+När nästa version (efter 0.2.0) kommer så kör vi om EQC-proverna parallellt i Örebro och Linköping för validering.
+
+E.Coli-överföring stoppad. Jenny testar att föra över igen.
+
+
+**2025_11_**
+
+
+
 **2025_10_13**
 
 E.coli och Klebsiella körda i JASEN. Två fel (kopplade till konfig). Halfdan rapporterar issue till JASEN.
