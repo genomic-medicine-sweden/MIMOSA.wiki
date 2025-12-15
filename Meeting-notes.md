@@ -1,10 +1,10 @@
 **2025_12_15**
 
-
 När nästa version (efter 0.2.0) kommer så kör vi om EQC-proverna parallellt i Örebro och Linköping för validering.
 
 E.Coli-överföring stoppad. Jenny testar att föra över igen.
 
+Mårten kontrollerar smtp-settings för NGP/lokalt. Halfdan skickar java-kod som han använt innan för auto-mail.
 
 **2025_11_**
 
