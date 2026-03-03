@@ -1,3 +1,13 @@
+**2026_03_02**
+
+Ny version släppt, (0.4). Inkluderar bl.a. drag and drop för uppdatering av metadata och feedback hur långt processering kommit. Fullständig lista finns i changelog.
+
+Zenodo versionering infört.
+
+
+
+
+
 **2025_12_15**
 
 När nästa version (efter 0.2.0) kommer så kör vi om EQC-proverna parallellt i Örebro och Linköping för validering.
