@@ -1,11 +1,14 @@
+**2026_03_30**
+
+Notifications-del påbörjad (kommer i nästa version). Mailutskick inkluderad med nivåer av uppdatering (direkt, daglig, vecko).
+
+Mårten delar Örebros körning av kontrollstammar (4 st), koordinerar med Jan. 
+
 **2026_03_02**
 
 Ny version släppt, (0.4). Inkluderar bl.a. drag and drop för uppdatering av metadata och feedback hur långt processering kommit. Fullständig lista finns i changelog.
 
 Zenodo versionering infört.
-
-
-
 
 
 **2025_12_15**
