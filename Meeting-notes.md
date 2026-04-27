@@ -4,7 +4,7 @@ Notifications klar och släppt.
 
 Jenny kan ladda ner från NGP, Örebros kontroll-stammar ligger inte där än dock. Mårten kollar med Jan.
 
-Jenny kollar med QCMD angående att använda QC-utskicket. Hon letar även efter lämpligt utvärderingsdataset som är publicerade för Klebisella och E.Coli.
+Jenny kollar med QCMD angående att använda QC-utskicket. Hon letar även efter lämpligt utvärderingsdataset som är publicerade för Klebsiella och E.Coli.
 
 
 
