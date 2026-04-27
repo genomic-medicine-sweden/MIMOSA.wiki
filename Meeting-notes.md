@@ -1,3 +1,13 @@
+**2026_04_27**
+
+Notifications klar och släppt.
+
+Jenny kan ladda ner från NGP, Örebros kontroll-stammar ligger inte där än dock. Mårten kollar med Jan.
+
+Jenny kollar med QCMD angående att använda QC-utskicket. Hon letar även efter lämpligt utvärderingsdataset som är publicerade för Klebisella och E.Coli.
+
+
+
 **2026_03_30**
 
 Notifications-del påbörjad (kommer i nästa version). Mailutskick inkluderad med nivåer av uppdatering (direkt, daglig, vecko).
